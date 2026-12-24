@@ -1,21 +1,22 @@
-# Organizador de Tarefas ✅
+# Organizador de Tarefas 2.0 ✨
 
-Aplicativo simples e gratuito para organizar tarefas, criado como primeiro projeto open source de CrisTomadon.
+Aplicativo open source de tarefas, com interface responsiva, modo escuro, filtros e indicadores de progresso.
 
-## Funcionalidades
-- Adicionar tarefas
-- Marcar tarefas concluídas
-- Excluir tarefas
-- Salvar tarefas localmente no navegador
+## Recursos
+- Criar, concluir e excluir tarefas
+- Alternar entre modo claro e escuro (preferência salva)
+- Filtrar tarefas: todas, pendentes e feitas
+- Ver totais de tarefas
+- Salvar tarefas no navegador usando localStorage
 
-## Como usar
-Baixe os arquivos e abra `index.html` no navegador. Não precisa instalar nada.
+## Como executar
+Abra `index.html` no navegador. Não há dependências ou instalação.
 
-## Tecnologias
-HTML, CSS e JavaScript, sem dependências.
+## Atualização da versão 1.0
+Substitua `index.html`, `style.css` e `script.js` pelos arquivos desta versão. As tarefas antigas usam a mesma chave de armazenamento (`cris-tarefas-v1`) e devem permanecer no mesmo navegador e endereço.
 
-## Como contribuir
-Sugestões, correções e melhorias são bem-vindas por meio de issues e pull requests.
+## Contribuições
+Sugestões e pull requests são bem-vindos.
 
 ## Licença
-MIT. Consulte `LICENSE`.
+MIT, veja `LICENSE`.
